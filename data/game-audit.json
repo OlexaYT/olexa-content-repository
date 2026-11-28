@@ -1,22 +1,22 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T13:06:09.900Z",
+  "generatedAt": "2026-11-28T20:58:48.586Z",
   "summary": {
-    "totalVideos": 6343,
-    "beforeIdentifiedVideos": 3185,
+    "totalVideos": 6344,
+    "beforeIdentifiedVideos": 3186,
     "beforeCoveragePercent": 50.2,
     "identifiedVideos": 4998,
     "coveragePercent": 78.8,
-    "coverageGain": 1813,
-    "steamLinkedVideos": 3182,
+    "coverageGain": 1812,
+    "steamLinkedVideos": 3183,
     "canonicalGames": 767,
-    "unidentifiedVideos": 1345,
-    "ambiguousVideos": 667,
+    "unidentifiedVideos": 1346,
+    "ambiguousVideos": 668,
     "duplicateMappingGroups": 8,
     "malformedGameNames": 0,
     "identificationSources": {
       "steam": 3063,
-      "unidentified": 1345,
+      "unidentified": 1346,
       "title": 781,
       "metadata": 759,
       "tags": 188,
@@ -63,7 +63,7 @@
       "id": "ChOVBro2sZw",
       "title": "Every Time I Get Hit, the Roguelike Changes",
       "publishedAt": "2023-03-26T18:00:05Z",
-      "views": 608721,
+      "views": 608729,
       "candidates": [
         {
           "slug": "steam-311690",
@@ -118,7 +118,7 @@
       "id": "ZZpwOlLLL6I",
       "title": "The HISTORY of the Binding of Isaac!  |  [ Original to Repentance ]",
       "publishedAt": "2020-01-26T18:00:07Z",
-      "views": 582484,
+      "views": 582487,
       "candidates": [
         {
           "slug": "the-binding-of-isaac",
@@ -224,7 +224,7 @@
       "id": "Tw4-1FQbrfM",
       "title": "The HISTORY of the Keeper in the Binding of Isaac!  [Original to Repentance]",
       "publishedAt": "2021-10-23T17:00:16Z",
-      "views": 431898,
+      "views": 431900,
       "candidates": [
         {
           "slug": "the-binding-of-isaac",
@@ -272,7 +272,7 @@
       "id": "JJMcsstCddQ",
       "title": "101 MORE Facts about The Binding of Isaac AFTERBIRTH+!",
       "publishedAt": "2020-05-24T18:00:06Z",
-      "views": 326970,
+      "views": 326971,
       "candidates": [
         {
           "slug": "binding-of-isaac-afterbirth",
@@ -393,7 +393,7 @@
       "id": "gp76eqyDlxs",
       "title": "Every Time I Get Hit, the Roguelike Changes through History",
       "publishedAt": "2023-11-05T16:00:33Z",
-      "views": 213495,
+      "views": 213497,
       "candidates": [
         {
           "slug": "steam-311690",
@@ -446,7 +446,7 @@
       "id": "_IyHzB9MxVc",
       "title": "Every Time I Get Hit, MORE Roguelikes Change",
       "publishedAt": "2023-04-05T18:00:12Z",
-      "views": 195654,
+      "views": 195655,
       "candidates": [
         {
           "slug": "steam-311690",
@@ -610,7 +610,7 @@
       "id": "yVI8Tul6nzY",
       "title": "25 Facts You May Not Have Known About the Binding of Isaac AFTERBIRTH",
       "publishedAt": "2016-06-14T18:30:53Z",
-      "views": 92135,
+      "views": 92136,
       "candidates": [
         {
           "slug": "binding-of-isaac-afterbirth",
@@ -661,7 +661,7 @@
       "id": "j3Oa3ClY7nc",
       "title": "RANKING ALL 34 CHARACTERS IN THE BINDING OF ISAAC: REPENTANCE...",
       "publishedAt": "2021-06-26T17:00:20Z",
-      "views": 91676,
+      "views": 91678,
       "candidates": [
         {
           "slug": "steam-1426300",
@@ -700,7 +700,7 @@
       "id": "jayeMzegTCA",
       "title": "😅",
       "publishedAt": "2026-06-18T11:11:03Z",
-      "views": 76726,
+      "views": 76732,
       "candidates": [
         {
           "slug": "steam-3618850",
@@ -751,7 +751,7 @@
       "id": "oSEoUIn7naY",
       "title": "The BEST Big Number Roguelike of 2026",
       "publishedAt": "2026-09-29T16:00:38Z",
-      "views": 72558,
+      "views": 72600,
       "candidates": [
         {
           "slug": "steam-2097570",
@@ -779,7 +779,7 @@
       "id": "5Fb9GwVlEpk",
       "title": "Slot Machine + Balatro = NEW ROGUELIKE",
       "publishedAt": "2025-10-09T16:00:07Z",
-      "views": 68818,
+      "views": 68833,
       "candidates": [
         {
           "slug": "steam-2379780",
@@ -827,7 +827,7 @@
       "id": "n7GKg2mlnDo",
       "title": "TOP 10 HATED ENEMIES!",
       "publishedAt": "2016-04-01T05:35:04Z",
-      "views": 57536,
+      "views": 57537,
       "candidates": [
         {
           "slug": "minecraft",
@@ -1493,7 +1493,7 @@
       "id": "Q2qkxfUbUWg",
       "title": "Every Time I Get Hit, the Roguelike Changes to the Next Letter in the Alphabet",
       "publishedAt": "2024-03-18T15:00:31Z",
-      "views": 22543,
+      "views": 22544,
       "candidates": [
         {
           "slug": "steam-311690",
@@ -1837,7 +1837,7 @@
       "id": "UQKnQl0GZX8",
       "title": "FIEND FOLIO, IPECAC, AND RETRIBUTION!?  | Ultra Modded Eden Streaks",
       "publishedAt": "2021-01-16T17:00:11Z",
-      "views": 17634,
+      "views": 17635,
       "candidates": [
         {
           "slug": "steam-1426300",
@@ -2404,7 +2404,7 @@
       "id": "BF86jeudPAc",
       "title": "I'M PLAYING AS A *CAR* IN THE BINDING OF ISAAC REPENTANCE...",
       "publishedAt": "2022-04-05T18:00:07Z",
-      "views": 12613,
+      "views": 12615,
       "candidates": [
         {
           "slug": "steam-1426300",
@@ -5199,7 +5199,7 @@
       "id": "h4fK31LookA",
       "title": "FTB Tutorial: Railcraft Tanks",
       "publishedAt": "2013-10-04T23:35:35Z",
-      "views": 4823,
+      "views": 4824,
       "candidates": [
         {
           "slug": "minecraft",
@@ -5707,7 +5707,7 @@
       "id": "4tCw25H4e78",
       "title": "First Person Deckbuilding Roguelite?!  |  Olexa Looks at: Shroom and Gloom",
       "publishedAt": "2022-02-24T19:00:03Z",
-      "views": 4290,
+      "views": 4292,
       "candidates": [
         {
           "slug": "steam-3271280",
@@ -7132,7 +7132,7 @@
       "id": "NChDHrAnBeg",
       "title": "WHOLESOMEVERSE PYRAMID!  |  Drafting our run",
       "publishedAt": "2021-08-22T17:00:27Z",
-      "views": 2946,
+      "views": 2947,
       "candidates": [
         {
           "slug": "steam-311690",
@@ -7772,7 +7772,7 @@
       "id": "_Ju9R9ek5bQ",
       "title": "Happy Wheels Part 1: Gruesome Deaths",
       "publishedAt": "2012-10-22T22:57:53Z",
-      "views": 2547,
+      "views": 2548,
       "candidates": [
         {
           "slug": "minecraft",
@@ -9216,7 +9216,7 @@
       "id": "D6z_usuHiLk",
       "title": "Tekkit Factories Part 2: Double the Rubber and Twice the Trouble",
       "publishedAt": "2012-07-19T20:51:56Z",
-      "views": 1139,
+      "views": 1140,
       "candidates": [
         {
           "slug": "minecraft",
@@ -14363,23 +14363,6 @@
       ]
     },
     {
-      "id": "6CjhKPWadGg",
-      "title": "Feed the Beast Episode 2: Exploring Mines",
-      "publishedAt": "2013-04-11T03:02:32Z",
-      "views": 141,
-      "candidates": [
-        {
-          "slug": "minecraft",
-          "name": "Minecraft",
-          "score": 81,
-          "reasons": [
-            "tag family “minecraft”",
-            "tag names “minecraft”"
-          ]
-        }
-      ]
-    },
-    {
       "id": "j5LaQ8suTE4",
       "title": "SURF TO VICTORY! :: Ultimate Chicken Horse with Friends :: 6",
       "publishedAt": "2016-12-01T19:00:01Z",
@@ -14478,6 +14461,23 @@
       "id": "yYig_8MtX4A",
       "title": "Between the Sun and Moon Episode 6: White Wool?!",
       "publishedAt": "2013-12-13T00:13:47Z",
+      "views": 139,
+      "candidates": [
+        {
+          "slug": "minecraft",
+          "name": "Minecraft",
+          "score": 81,
+          "reasons": [
+            "tag family “minecraft”",
+            "tag names “minecraft”"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6CjhKPWadGg",
+      "title": "Feed the Beast Episode 2: Exploring Mines",
+      "publishedAt": "2013-04-11T03:02:32Z",
       "views": 139,
       "candidates": [
         {
@@ -20374,6 +20374,15 @@
       ]
     },
     {
+      "id": "vMAOdVmlAHc",
+      "title": "I Automated Golf",
+      "steamAppIds": [
+        "4901780",
+        "5277540"
+      ],
+      "reason": "Multiple Steam App IDs appear in one video description."
+    },
+    {
       "id": "Jy_GCbnT6K8",
       "title": "It All Goes Down Today in Probably Stolen",
       "steamAppIds": [
@@ -21528,7 +21537,7 @@
       "id": "ChOVBro2sZw",
       "title": "Every Time I Get Hit, the Roguelike Changes",
       "publishedAt": "2023-03-26T18:00:05Z",
-      "views": 608721,
+      "views": 608729,
       "tags": [
         "olexa",
         "roguelike",
@@ -21549,7 +21558,7 @@
       "id": "ZZpwOlLLL6I",
       "title": "The HISTORY of the Binding of Isaac!  |  [ Original to Repentance ]",
       "publishedAt": "2020-01-26T18:00:07Z",
-      "views": 582484,
+      "views": 582487,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -21633,7 +21642,7 @@
       "id": "Tw4-1FQbrfM",
       "title": "The HISTORY of the Keeper in the Binding of Isaac!  [Original to Repentance]",
       "publishedAt": "2021-10-23T17:00:16Z",
-      "views": 431898,
+      "views": 431900,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -21654,7 +21663,7 @@
       "id": "oqfKhyP1Wdk",
       "title": "I Made Roguelike Lockout Bingo, Except There’s a Twist…",
       "publishedAt": "2025-08-24T17:00:58Z",
-      "views": 365851,
+      "views": 366028,
       "tags": [
         "olexa",
         "lockout bingo",
@@ -21675,7 +21684,7 @@
       "id": "JJMcsstCddQ",
       "title": "101 MORE Facts about The Binding of Isaac AFTERBIRTH+!",
       "publishedAt": "2020-05-24T18:00:06Z",
-      "views": 326970,
+      "views": 326971,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -21780,7 +21789,7 @@
       "id": "gp76eqyDlxs",
       "title": "Every Time I Get Hit, the Roguelike Changes through History",
       "publishedAt": "2023-11-05T16:00:33Z",
-      "views": 213495,
+      "views": 213497,
       "tags": [
         "olexa",
         "best roguelike games 2023",
@@ -21822,7 +21831,7 @@
       "id": "_IyHzB9MxVc",
       "title": "Every Time I Get Hit, MORE Roguelikes Change",
       "publishedAt": "2023-04-05T18:00:12Z",
-      "views": 195654,
+      "views": 195655,
       "tags": [
         "olexa",
         "roguelike",
@@ -21864,7 +21873,7 @@
       "id": "1ZGM_kbnabY",
       "title": "The ONLY Overwhelmingly Positive Deckbuilding Roguelikes",
       "publishedAt": "2024-06-24T16:00:04Z",
-      "views": 159002,
+      "views": 159020,
       "tags": [
         "olexa",
         "best roguelike games",
@@ -21906,7 +21915,7 @@
       "id": "x0U2egI8Tfw",
       "title": "My Illegal Cyberpunk Shop Is Finally Open",
       "publishedAt": "2026-10-31T19:13:41Z",
-      "views": 146544,
+      "views": 146776,
       "tags": [
         "olexa",
         "Probably Stolen",
@@ -21982,7 +21991,7 @@
       "id": "au9CptSolpI",
       "title": "Roguelike Deckbuilding... Tetris?",
       "publishedAt": "2025-01-23T16:00:03Z",
-      "views": 109548,
+      "views": 109551,
       "tags": [
         "olexa",
         "drop duchy",
@@ -22080,7 +22089,7 @@
       "id": "yVI8Tul6nzY",
       "title": "25 Facts You May Not Have Known About the Binding of Isaac AFTERBIRTH",
       "publishedAt": "2016-06-14T18:30:53Z",
-      "views": 92135,
+      "views": 92136,
       "tags": [
         "yt:quality=high",
         "minecraft",
@@ -22101,7 +22110,7 @@
       "id": "j3Oa3ClY7nc",
       "title": "RANKING ALL 34 CHARACTERS IN THE BINDING OF ISAAC: REPENTANCE...",
       "publishedAt": "2021-06-26T17:00:20Z",
-      "views": 91676,
+      "views": 91678,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -22132,7 +22141,7 @@
       "id": "ImfjWGcKC4U",
       "title": "The BEST Top Down Shooter Roguelike in Years",
       "publishedAt": "2025-03-11T15:00:32Z",
-      "views": 88761,
+      "views": 88770,
       "tags": [
         "olexa",
         "odinfall game",
@@ -22202,7 +22211,7 @@
       "id": "ljcXEJxreWA",
       "title": "This is the Ultimate 200+ Roguelike Ranking",
       "publishedAt": "2023-04-28T15:00:35Z",
-      "views": 78401,
+      "views": 78407,
       "tags": [
         "olexa",
         "roguelike",
@@ -22239,7 +22248,7 @@
       "id": "jayeMzegTCA",
       "title": "😅",
       "publishedAt": "2026-06-18T11:11:03Z",
-      "views": 76726,
+      "views": 76732,
       "tags": [
         "olexa",
         "Pronoun palace",
@@ -22250,6 +22259,27 @@
         "Roguelite"
       ],
       "url": "https://www.youtube.com/watch?v=jayeMzegTCA"
+    },
+    {
+      "id": "MGP-10UKbZ0",
+      "title": "This Entire Game is One Giant Mystery",
+      "publishedAt": "2026-11-17T18:49:04Z",
+      "views": 74258,
+      "tags": [
+        "olexa",
+        "MONOMOON",
+        "MONOMOON gameplay",
+        "MONOMOON game",
+        "MONOMOON secrets",
+        "MONOMOON puzzles",
+        "MONOMOON walkthrough",
+        "MONOMOON review",
+        "Olexa",
+        "indie games",
+        "puzzle games",
+        "puzzle platformer"
+      ],
+      "url": "https://www.youtube.com/watch?v=MGP-10UKbZ0"
     },
     {
       "id": "CtXj2aMEzv0",
@@ -22273,31 +22303,10 @@
       "url": "https://www.youtube.com/watch?v=CtXj2aMEzv0"
     },
     {
-      "id": "MGP-10UKbZ0",
-      "title": "This Entire Game is One Giant Mystery",
-      "publishedAt": "2026-11-17T18:49:04Z",
-      "views": 73958,
-      "tags": [
-        "olexa",
-        "MONOMOON",
-        "MONOMOON gameplay",
-        "MONOMOON game",
-        "MONOMOON secrets",
-        "MONOMOON puzzles",
-        "MONOMOON walkthrough",
-        "MONOMOON review",
-        "Olexa",
-        "indie games",
-        "puzzle games",
-        "puzzle platformer"
-      ],
-      "url": "https://www.youtube.com/watch?v=MGP-10UKbZ0"
-    },
-    {
       "id": "oSEoUIn7naY",
       "title": "The BEST Big Number Roguelike of 2026",
       "publishedAt": "2026-09-29T16:00:38Z",
-      "views": 72558,
+      "views": 72600,
       "tags": [
         "olexa",
         "DiceVaders",
@@ -22318,7 +22327,7 @@
       "id": "-oEZgfxrRy4",
       "title": "Probably Stolen is Simply Excellent",
       "publishedAt": "2026-11-02T21:52:00Z",
-      "views": 72269,
+      "views": 72358,
       "tags": [
         "olexa",
         "Probably Stolen",
@@ -22339,7 +22348,7 @@
       "id": "4IFnXJIKidE",
       "title": "My Favorite Idle Farming Game is Back",
       "publishedAt": "2026-11-03T21:32:33Z",
-      "views": 71987,
+      "views": 72016,
       "tags": [
         "olexa",
         "the farmer was replaced",
@@ -22374,7 +22383,7 @@
       "id": "bcUNM9U4Uug",
       "title": "This INSANE Plants vs. Zombies Mod Shocked Me",
       "publishedAt": "2025-10-22T16:01:12Z",
-      "views": 71656,
+      "views": 71662,
       "tags": [
         "olexa",
         "pvz fusion",
@@ -22415,7 +22424,7 @@
       "id": "5Fb9GwVlEpk",
       "title": "Slot Machine + Balatro = NEW ROGUELIKE",
       "publishedAt": "2025-10-09T16:00:07Z",
-      "views": 68818,
+      "views": 68833,
       "tags": [
         "olexa",
         "runeborn",
@@ -22446,7 +22455,7 @@
       "id": "degtt6xGswo",
       "title": "I'm Organizing Orgies.",
       "publishedAt": "2026-10-24T16:00:40Z",
-      "views": 65494,
+      "views": 65496,
       "tags": [
         "olexa",
         "Orgynizer",
@@ -22477,7 +22486,7 @@
       "id": "iybVcN31EiI",
       "title": "The Rise of “Gambling” Roguelikes",
       "publishedAt": "2025-06-15T16:01:10Z",
-      "views": 59715,
+      "views": 59719,
       "tags": [
         "olexa",
         "slot machine roguelike",
@@ -22498,7 +22507,7 @@
       "id": "d6LLOEqOs2E",
       "title": "Every Upgrade Has a Downside in This New Tactical Roguelike",
       "publishedAt": "2026-09-24T17:30:05Z",
-      "views": 59108,
+      "views": 59109,
       "tags": [
         "olexa",
         "deified",
@@ -22519,7 +22528,7 @@
       "id": "y_udCZKYMc8",
       "title": "I've Been Hired to Find this Missing Person",
       "publishedAt": "2026-11-10T17:01:32Z",
-      "views": 57964,
+      "views": 58014,
       "tags": [
         "olexa",
         "hillthorn",
@@ -22540,7 +22549,7 @@
       "id": "n7GKg2mlnDo",
       "title": "TOP 10 HATED ENEMIES!",
       "publishedAt": "2016-04-01T05:35:04Z",
-      "views": 57536,
+      "views": 57537,
       "tags": [
         "yt:quality=high",
         "minecraft",
@@ -22582,7 +22591,7 @@
       "id": "hqILq03uoo4",
       "title": "The King is Watching... Can You Build and Defend his City?",
       "publishedAt": "2025-07-21T16:01:15Z",
-      "views": 55648,
+      "views": 55649,
       "tags": [
         "olexa",
         "the king is watching game",
@@ -22603,7 +22612,7 @@
       "id": "df-w0BtHXvk",
       "title": "And NOW the Game Begins in Probably Stolen",
       "publishedAt": "2026-11-04T20:21:14Z",
-      "views": 54804,
+      "views": 54870,
       "tags": [
         "olexa",
         "Probably Stolen",
@@ -22624,7 +22633,7 @@
       "id": "oXpTdgTnez4",
       "title": "New XCOM-style Roguelike Just Dropped",
       "publishedAt": "2025-07-05T15:01:24Z",
-      "views": 53175,
+      "views": 53176,
       "tags": [
         "olexa",
         "day of the shell game",
@@ -22645,7 +22654,7 @@
       "id": "xcjyFJOQ0ho",
       "title": "A Deckbuilding Roguelike All About Killing Your Own Cards (and pie)",
       "publishedAt": "2025-08-07T17:22:11Z",
-      "views": 53143,
+      "views": 53148,
       "tags": [
         "olexa",
         "the royal writ",
@@ -22687,7 +22696,7 @@
       "id": "mVAmApW560g",
       "title": "The Best Gambling Roguelike is FINALLY HERE! #ad",
       "publishedAt": "2024-08-05T18:00:34Z",
-      "views": 52550,
+      "views": 52551,
       "tags": [
         "olexa",
         "dungeons and degenerate gamblers",
@@ -22708,7 +22717,7 @@
       "id": "zH-k8v05zmU",
       "title": "H2O is Our New Way to Go in Probably Stolen",
       "publishedAt": "2026-11-05T21:05:01Z",
-      "views": 50951,
+      "views": 51005,
       "tags": [
         "olexa",
         "Probably Stolen",
@@ -22750,7 +22759,7 @@
       "id": "AHRUOLTf5bo",
       "title": "This Tiny Game Is Hiding Something Huge",
       "publishedAt": "2026-11-06T22:00:22Z",
-      "views": 50032,
+      "views": 50082,
       "tags": [
         "olexa",
         "PITH",
@@ -22792,7 +22801,7 @@
       "id": "Xi18G5kAEbU",
       "title": "I'm Building a Roguelike Cheese Factory",
       "publishedAt": "2026-10-26T18:49:21Z",
-      "views": 47919,
+      "views": 47932,
       "tags": [
         "olexa",
         "Cheese Factory",
@@ -22834,7 +22843,7 @@
       "id": "XNXU-8shZ58",
       "title": "We're Making BIG MOVES in Probably Stolen Today",
       "publishedAt": "2026-11-07T22:00:35Z",
-      "views": 45661,
+      "views": 45708,
       "tags": [
         "olexa",
         "Probably Stolen",
@@ -22946,7 +22955,7 @@
       "id": "_NA5adP4bL4",
       "title": "I Think I'm Harboring a Criminal in Probably Stolen",
       "publishedAt": "2026-11-09T18:28:11Z",
-      "views": 42352,
+      "views": 42413,
       "tags": [
         "olexa",
         "Probably Stolen",
@@ -23002,7 +23011,7 @@
       "id": "hd3NPLLaF_A",
       "title": "This Roguelike is Scary... (It Has British Food)",
       "publishedAt": "2026-10-29T20:00:04Z",
-      "views": 41249,
+      "views": 41253,
       "tags": [
         "olexa",
         "Hungry Horrors",
@@ -23044,7 +23053,7 @@
       "id": "xjhsH4icqAA",
       "title": "I CAUTIOUSLY Recommend this Slot Machine Roguelike... Here's Why",
       "publishedAt": "2024-02-18T16:00:39Z",
-      "views": 39235,
+      "views": 39237,
       "tags": [
         "olexa"
       ],
@@ -23075,7 +23084,7 @@
       "id": "DAbLIQ8jmuU",
       "title": "I Played the ULTIMATE Roguelike Challenge",
       "publishedAt": "2023-04-21T15:00:09Z",
-      "views": 39169,
+      "views": 39170,
       "tags": [
         "roguelike games",
         "best roguelike games",
@@ -23096,7 +23105,7 @@
       "id": "Rx3PJgB9pC4",
       "title": "This is a Counterfeit McRib...",
       "publishedAt": "2026-11-12T21:00:19Z",
-      "views": 36451,
+      "views": 36534,
       "tags": [
         "olexa",
         "Probably Stolen",
@@ -23145,7 +23154,7 @@
       "id": "60ga9HKATtA",
       "title": "They Call Me Cyberpunk Jesus Because I'm Turning Water into Wine",
       "publishedAt": "2026-11-06T18:36:38Z",
-      "views": 33683,
+      "views": 33726,
       "tags": [
         "olexa",
         "Probably Stolen",
@@ -23166,7 +23175,7 @@
       "id": "izACIo-Qin4",
       "title": "The Blade gun is SOOO good! #olexa #roguelike #roguelite #games #shotgunking",
       "publishedAt": "2023-02-01T23:00:21Z",
-      "views": 33036,
+      "views": 33043,
       "tags": [],
       "url": "https://www.youtube.com/watch?v=izACIo-Qin4"
     },
@@ -23174,7 +23183,7 @@
       "id": "eBPaBaPUBaM",
       "title": "This Unhinged Word Roguelike Got More Unhinged",
       "publishedAt": "2026-11-25T17:00:29Z",
-      "views": 32226,
+      "views": 33015,
       "tags": [
         "olexa",
         "cursed words",
@@ -23321,7 +23330,7 @@
       "id": "d84g4fO-HVc",
       "title": "I Asked For Help, and 5000 of You Answered",
       "publishedAt": "2026-08-24T20:00:04Z",
-      "views": 30772,
+      "views": 30773,
       "tags": [
         "olexa"
       ],
@@ -23352,7 +23361,7 @@
       "id": "Bz0ipTGQ_FQ",
       "title": "This is the Most Unique Metroidvania of All Time",
       "publishedAt": "2023-10-10T15:00:10Z",
-      "views": 29851,
+      "views": 29853,
       "tags": [
         "olexa",
         "laika: aged through blood",
@@ -23373,7 +23382,7 @@
       "id": "lAqAPlU6X2c",
       "title": "Top 10 Indie Games of 2025 pt. 2 #olexa #gaming #indiegames #goty #roguelike",
       "publishedAt": "2026-01-01T19:35:51Z",
-      "views": 29671,
+      "views": 29672,
       "tags": [
         "olexa"
       ],
@@ -23391,7 +23400,7 @@
       "id": "h5C94tCrrUg",
       "title": "We've Learned Something INCREDIBLE in Monomoon",
       "publishedAt": "2026-11-20T20:03:35Z",
-      "views": 29331,
+      "views": 29585,
       "tags": [
         "olexa",
         "MONOMOON",
@@ -23454,7 +23463,7 @@
       "id": "krNHocGEPOE",
       "title": "I'm Back to Water in Probably Stolen",
       "publishedAt": "2026-11-16T21:30:13Z",
-      "views": 27900,
+      "views": 27999,
       "tags": [
         "olexa",
         "Probably Stolen",
@@ -23470,6 +23479,27 @@
         "simulator games"
       ],
       "url": "https://www.youtube.com/watch?v=krNHocGEPOE"
+    },
+    {
+      "id": "4necaZf1mso",
+      "title": "This Puzzle Game is Hiding Something From Us...",
+      "publishedAt": "2026-11-18T17:00:22Z",
+      "views": 27477,
+      "tags": [
+        "olexa",
+        "MONOMOON",
+        "MONOMOON gameplay",
+        "MONOMOON game",
+        "MONOMOON secrets",
+        "MONOMOON puzzles",
+        "MONOMOON walkthrough",
+        "MONOMOON review",
+        "Olexa",
+        "indie games",
+        "puzzle games",
+        "puzzle platformer"
+      ],
+      "url": "https://www.youtube.com/watch?v=4necaZf1mso"
     },
     {
       "id": "CmHdcJ6KoMQ",
@@ -23493,27 +23523,6 @@
       "url": "https://www.youtube.com/watch?v=CmHdcJ6KoMQ"
     },
     {
-      "id": "4necaZf1mso",
-      "title": "This Puzzle Game is Hiding Something From Us...",
-      "publishedAt": "2026-11-18T17:00:22Z",
-      "views": 27340,
-      "tags": [
-        "olexa",
-        "MONOMOON",
-        "MONOMOON gameplay",
-        "MONOMOON game",
-        "MONOMOON secrets",
-        "MONOMOON puzzles",
-        "MONOMOON walkthrough",
-        "MONOMOON review",
-        "Olexa",
-        "indie games",
-        "puzzle games",
-        "puzzle platformer"
-      ],
-      "url": "https://www.youtube.com/watch?v=4necaZf1mso"
-    },
-    {
       "id": "cOIYmqvwkyE",
       "title": "WHEEL OF ISAAC 5! (LIVE)",
       "publishedAt": "2017-11-12T17:38:36Z",
@@ -23531,7 +23540,7 @@
       "id": "wmYMpsbMlA0",
       "title": "This Experimental Puzzle Game Has 100,000,000+ Spell Combinations?!",
       "publishedAt": "2026-03-12T16:01:36Z",
-      "views": 26449,
+      "views": 26457,
       "tags": [
         "olexa",
         "rhell",
@@ -23552,7 +23561,7 @@
       "id": "NoUoUSeN9QE",
       "title": "I'm Saving Lives and Ruining Addicts in Probably Stolen",
       "publishedAt": "2026-11-21T17:00:26Z",
-      "views": 26002,
+      "views": 26167,
       "tags": [
         "olexa",
         "Probably Stolen",
@@ -23676,6 +23685,27 @@
       "url": "https://www.youtube.com/watch?v=-WctIlHCmFQ"
     },
     {
+      "id": "vEMLj1HNhFE",
+      "title": "This is the Lost Episode (sorry)",
+      "publishedAt": "2026-11-17T22:07:21Z",
+      "views": 23898,
+      "tags": [
+        "olexa",
+        "Probably Stolen",
+        "Probably Stolen Cyberpunk Pawnshop Simulator",
+        "cyberpunk pawnshop simulator",
+        "pawn shop simulator",
+        "shop simulator",
+        "illegal shop simulator",
+        "cyberpunk simulator",
+        "indie game",
+        "indie games",
+        "simulation game",
+        "simulator games"
+      ],
+      "url": "https://www.youtube.com/watch?v=vEMLj1HNhFE"
+    },
+    {
       "id": "nf9GggDmojY",
       "title": "SWORN is Your Next Co-op Action Roguelike Obsession",
       "publishedAt": "2025-01-20T16:00:50Z",
@@ -23716,27 +23746,6 @@
         "shroom and gloom thai"
       ],
       "url": "https://www.youtube.com/watch?v=x-il0eTmX4U"
-    },
-    {
-      "id": "vEMLj1HNhFE",
-      "title": "This is the Lost Episode (sorry)",
-      "publishedAt": "2026-11-17T22:07:21Z",
-      "views": 23829,
-      "tags": [
-        "olexa",
-        "Probably Stolen",
-        "Probably Stolen Cyberpunk Pawnshop Simulator",
-        "cyberpunk pawnshop simulator",
-        "pawn shop simulator",
-        "shop simulator",
-        "illegal shop simulator",
-        "cyberpunk simulator",
-        "indie game",
-        "indie games",
-        "simulation game",
-        "simulator games"
-      ],
-      "url": "https://www.youtube.com/watch?v=vEMLj1HNhFE"
     },
     {
       "id": "yvgxt-0nh28",
@@ -23784,7 +23793,7 @@
       "id": "Q2qkxfUbUWg",
       "title": "Every Time I Get Hit, the Roguelike Changes to the Next Letter in the Alphabet",
       "publishedAt": "2024-03-18T15:00:31Z",
-      "views": 22543,
+      "views": 22544,
       "tags": [
         "olexa",
         "best roguelike games 2023",
@@ -23847,7 +23856,7 @@
       "id": "P3Y1HTIIYuA",
       "title": "I Destroyed the Developer of this Pokemon Roguelike",
       "publishedAt": "2026-06-16T10:54:46Z",
-      "views": 21490,
+      "views": 21492,
       "tags": [
         "olexa",
         "Pokemon",
@@ -23865,10 +23874,31 @@
       "url": "https://www.youtube.com/watch?v=P3Y1HTIIYuA"
     },
     {
+      "id": "KRHyAVMCuxw",
+      "title": "This Roguelike Autobattler Turns Time into Your Ally",
+      "publishedAt": "2026-11-27T17:00:37Z",
+      "views": 21319,
+      "tags": [
+        "olexa",
+        "midnight rogues",
+        "midnight rogue",
+        "midnight rogues gameplay",
+        "rogue midnight",
+        "game",
+        "midnight rogues guide",
+        "wow midnight rogue",
+        "midnight rogue pvp",
+        "midnight rogues trailer",
+        "midnight rogues review",
+        "midnight"
+      ],
+      "url": "https://www.youtube.com/watch?v=KRHyAVMCuxw"
+    },
+    {
       "id": "st2prXV9pPQ",
       "title": "Can Roguelikes be \"Cozy Games\"?",
       "publishedAt": "2025-06-04T16:01:25Z",
-      "views": 21312,
+      "views": 21314,
       "tags": [
         "olexa",
         "roguelike",
@@ -23926,6 +23956,27 @@
         "should i play wardrum"
       ],
       "url": "https://www.youtube.com/watch?v=WRrWO_tUb3s"
+    },
+    {
+      "id": "nHj3bfwv2fQ",
+      "title": "We Have a New Goal in Probably Stolen",
+      "publishedAt": "2026-11-25T22:17:41Z",
+      "views": 20654,
+      "tags": [
+        "olexa",
+        "Probably Stolen",
+        "Probably Stolen Cyberpunk Pawnshop Simulator",
+        "cyberpunk pawnshop simulator",
+        "pawn shop simulator",
+        "shop simulator",
+        "illegal shop simulator",
+        "cyberpunk simulator",
+        "indie game",
+        "indie games",
+        "simulation game",
+        "simulator games"
+      ],
+      "url": "https://www.youtube.com/watch?v=nHj3bfwv2fQ"
     },
     {
       "id": "GJRAsoVIVb4",
@@ -23988,27 +24039,6 @@
       "url": "https://www.youtube.com/watch?v=g86WM8mYWPI"
     },
     {
-      "id": "nHj3bfwv2fQ",
-      "title": "We Have a New Goal in Probably Stolen",
-      "publishedAt": "2026-11-25T22:17:41Z",
-      "views": 20209,
-      "tags": [
-        "olexa",
-        "Probably Stolen",
-        "Probably Stolen Cyberpunk Pawnshop Simulator",
-        "cyberpunk pawnshop simulator",
-        "pawn shop simulator",
-        "shop simulator",
-        "illegal shop simulator",
-        "cyberpunk simulator",
-        "indie game",
-        "indie games",
-        "simulation game",
-        "simulator games"
-      ],
-      "url": "https://www.youtube.com/watch?v=nHj3bfwv2fQ"
-    },
-    {
       "id": "GIGPBEUSmQc",
       "title": "PACIFIST ISAAC! [PAC1F1ST Seed Challenge]",
       "publishedAt": "2018-08-22T17:00:01Z",
@@ -24064,7 +24094,7 @@
       "id": "dy8-PhCg7yg",
       "title": "Getting My Feet Wet and My Hands Dirty in Uncle Chop's Rocket Shop",
       "publishedAt": "2025-12-04T17:01:12Z",
-      "views": 19445,
+      "views": 19444,
       "tags": [
         "olexa",
         "uncle chops rocket shop",
@@ -24102,7 +24132,7 @@
       "id": "C7kDFFQf8Vo",
       "title": "DO NOT SERVE THIS MAN",
       "publishedAt": "2026-01-02T18:00:13Z",
-      "views": 19213,
+      "views": 19214,
       "tags": [],
       "url": "https://www.youtube.com/watch?v=C7kDFFQf8Vo"
     },
@@ -24152,7 +24182,7 @@
       "id": "fdpZKaPk5MM",
       "title": "Are Old Games STILL FUN in 2024?",
       "publishedAt": "2024-04-15T18:01:33Z",
-      "views": 18711,
+      "views": 18712,
       "tags": [
         "olexa",
         "peggle",
@@ -24215,7 +24245,7 @@
       "id": "-2xUvaj2Rjw",
       "title": "Boardgames are Roguelikes… here’s why",
       "publishedAt": "2025-07-27T17:20:41Z",
-      "views": 18113,
+      "views": 18116,
       "tags": [
         "olexa",
         "roguelikes",
@@ -24233,31 +24263,10 @@
       "url": "https://www.youtube.com/watch?v=-2xUvaj2Rjw"
     },
     {
-      "id": "KRHyAVMCuxw",
-      "title": "This Roguelike Autobattler Turns Time into Your Ally",
-      "publishedAt": "2026-11-27T17:00:37Z",
-      "views": 18103,
-      "tags": [
-        "olexa",
-        "midnight rogues",
-        "midnight rogue",
-        "midnight rogues gameplay",
-        "rogue midnight",
-        "game",
-        "midnight rogues guide",
-        "wow midnight rogue",
-        "midnight rogue pvp",
-        "midnight rogues trailer",
-        "midnight rogues review",
-        "midnight"
-      ],
-      "url": "https://www.youtube.com/watch?v=KRHyAVMCuxw"
-    },
-    {
       "id": "kU-B3aKGAW4",
       "title": "I've Never Been More Excited for My Channel",
       "publishedAt": "2025-11-30T18:20:44Z",
-      "views": 17951,
+      "views": 17953,
       "tags": [
         "olexa"
       ],
@@ -24267,7 +24276,7 @@
       "id": "HvKVUTber84",
       "title": "GUILLO4N— it's just the zaratana fight",
       "publishedAt": "2026-04-17T16:00:26Z",
-      "views": 17871,
+      "views": 17873,
       "tags": [
         "olexa"
       ],
@@ -24277,7 +24286,7 @@
       "id": "Ek435hFe_2M",
       "title": "PVZ Fusion is an Automation Game (someone tell @orbitalpotato)",
       "publishedAt": "2025-12-07T20:00:11Z",
-      "views": 17857,
+      "views": 17858,
       "tags": [
         "olexa",
         "pvz fusion",
@@ -24298,7 +24307,7 @@
       "id": "UQKnQl0GZX8",
       "title": "FIEND FOLIO, IPECAC, AND RETRIBUTION!?  | Ultra Modded Eden Streaks",
       "publishedAt": "2021-01-16T17:00:11Z",
-      "views": 17634,
+      "views": 17635,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -24329,7 +24338,7 @@
       "id": "KsF5rkoyHHw",
       "title": "The Lucky Blover Arc",
       "publishedAt": "2025-12-14T22:30:05Z",
-      "views": 17007,
+      "views": 17009,
       "tags": [
         "olexa",
         "pvz fusion",
@@ -24369,6 +24378,27 @@
       "url": "https://www.youtube.com/watch?v=XfPxk-1oFHY"
     },
     {
+      "id": "GgC_SXbFAIU",
+      "title": "MONOMOON Episode #4 (spoiler free titles and thumbnail now)",
+      "publishedAt": "2026-11-26T21:06:01Z",
+      "views": 16849,
+      "tags": [
+        "olexa",
+        "MONOMOON",
+        "MONOMOON gameplay",
+        "MONOMOON game",
+        "MONOMOON secrets",
+        "MONOMOON puzzles",
+        "MONOMOON walkthrough",
+        "MONOMOON review",
+        "Olexa",
+        "indie games",
+        "puzzle games",
+        "puzzle platformer"
+      ],
+      "url": "https://www.youtube.com/watch?v=GgC_SXbFAIU"
+    },
+    {
       "id": "n6fJDVTdsto",
       "title": "BREAKING NEWS: Washed up Isaac YouTuber Plays Isaac for First Time in Years",
       "publishedAt": "2025-11-05T22:00:52Z",
@@ -24403,7 +24433,7 @@
       "id": "7Mpt5-HnmtA",
       "title": "If You Were Concerned I Learned How to Read, Don't Worry",
       "publishedAt": "2025-12-11T20:00:07Z",
-      "views": 16710,
+      "views": 16709,
       "tags": [
         "olexa",
         "uncle chops rocket shop",
@@ -24424,7 +24454,7 @@
       "id": "G33TyVDKLl8",
       "title": "Who else up torching they wood",
       "publishedAt": "2025-11-25T20:00:14Z",
-      "views": 16461,
+      "views": 16464,
       "tags": [
         "olexa"
       ],
@@ -24455,7 +24485,7 @@
       "id": "rwh-eUGaaqw",
       "title": "I've Got Huge Melons",
       "publishedAt": "2026-01-02T21:00:58Z",
-      "views": 16303,
+      "views": 16304,
       "tags": [
         "olexa",
         "pvz fusion",
@@ -24471,27 +24501,6 @@
         "pvz fusion all fusions"
       ],
       "url": "https://www.youtube.com/watch?v=rwh-eUGaaqw"
-    },
-    {
-      "id": "GgC_SXbFAIU",
-      "title": "MONOMOON Episode #4 (spoiler free titles and thumbnail now)",
-      "publishedAt": "2026-11-26T21:06:01Z",
-      "views": 16175,
-      "tags": [
-        "olexa",
-        "MONOMOON",
-        "MONOMOON gameplay",
-        "MONOMOON game",
-        "MONOMOON secrets",
-        "MONOMOON puzzles",
-        "MONOMOON walkthrough",
-        "MONOMOON review",
-        "Olexa",
-        "indie games",
-        "puzzle games",
-        "puzzle platformer"
-      ],
-      "url": "https://www.youtube.com/watch?v=GgC_SXbFAIU"
     },
     {
       "id": "oRpKdHFtLbM",
@@ -24586,7 +24595,7 @@
       "id": "XKMYhryiHx4",
       "title": "I should NOT be laughing",
       "publishedAt": "2026-07-22T13:00:18Z",
-      "views": 15058,
+      "views": 15063,
       "tags": [
         "olexa"
       ],
@@ -24633,7 +24642,7 @@
       "id": "7uK1rXptSeM",
       "title": "The Pope May Be Watching My Videos",
       "publishedAt": "2026-06-19T11:55:22Z",
-      "views": 14584,
+      "views": 14589,
       "tags": [
         "olexa"
       ],
@@ -24643,7 +24652,7 @@
       "id": "fKinc71yrkE",
       "title": "It's Time to Prep for the Cultist Ending in Uncle Chop's Rocket Shop",
       "publishedAt": "2025-12-22T22:00:42Z",
-      "views": 14333,
+      "views": 14332,
       "tags": [
         "olexa",
         "uncle chops rocket shop",
@@ -24790,7 +24799,7 @@
       "id": "DHe4YOqCyT0",
       "title": "1 Hour of Pain in Uncle Chop's Rocket Shop",
       "publishedAt": "2025-12-18T17:00:19Z",
-      "views": 13331,
+      "views": 13330,
       "tags": [
         "olexa",
         "uncle chops rocket shop",
@@ -24882,6 +24891,27 @@
       "url": "https://www.youtube.com/watch?v=UN3MTOTca7A"
     },
     {
+      "id": "Jy_GCbnT6K8",
+      "title": "It All Goes Down Today in Probably Stolen",
+      "publishedAt": "2026-11-27T21:00:03Z",
+      "views": 12687,
+      "tags": [
+        "olexa",
+        "Probably Stolen",
+        "Probably Stolen Cyberpunk Pawnshop Simulator",
+        "cyberpunk pawnshop simulator",
+        "pawn shop simulator",
+        "shop simulator",
+        "illegal shop simulator",
+        "cyberpunk simulator",
+        "indie game",
+        "indie games",
+        "simulation game",
+        "simulator games"
+      ],
+      "url": "https://www.youtube.com/watch?v=Jy_GCbnT6K8"
+    },
+    {
       "id": "sE9y8BVa86Y",
       "title": "INFINITE BRIMSTONE! :: Modded Isaac: Rotation Streak :: 15",
       "publishedAt": "2018-12-08T16:10:00Z",
@@ -24902,7 +24932,7 @@
       "id": "BF86jeudPAc",
       "title": "I'M PLAYING AS A *CAR* IN THE BINDING OF ISAAC REPENTANCE...",
       "publishedAt": "2022-04-05T18:00:07Z",
-      "views": 12613,
+      "views": 12615,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -25162,7 +25192,7 @@
       "id": "VhS2pRbgzOQ",
       "title": "I broke Modded Gungeon… again… #olexa #roguelike #roguelite #games #gungeon #enterthegungeon",
       "publishedAt": "2023-01-24T03:33:51Z",
-      "views": 10834,
+      "views": 10837,
       "tags": [],
       "url": "https://www.youtube.com/watch?v=VhS2pRbgzOQ"
     },
@@ -25339,27 +25369,6 @@
         "wheel"
       ],
       "url": "https://www.youtube.com/watch?v=q55kVKkKpmE"
-    },
-    {
-      "id": "Jy_GCbnT6K8",
-      "title": "It All Goes Down Today in Probably Stolen",
-      "publishedAt": "2026-11-27T21:00:03Z",
-      "views": 10400,
-      "tags": [
-        "olexa",
-        "Probably Stolen",
-        "Probably Stolen Cyberpunk Pawnshop Simulator",
-        "cyberpunk pawnshop simulator",
-        "pawn shop simulator",
-        "shop simulator",
-        "illegal shop simulator",
-        "cyberpunk simulator",
-        "indie game",
-        "indie games",
-        "simulation game",
-        "simulator games"
-      ],
-      "url": "https://www.youtube.com/watch?v=Jy_GCbnT6K8"
     },
     {
       "id": "IxB79Y7md8g",
@@ -25924,7 +25933,7 @@
       "id": "COkABzTYUBA",
       "title": "What in the heck is this brother",
       "publishedAt": "2026-01-06T22:57:11Z",
-      "views": 8323,
+      "views": 8324,
       "tags": [],
       "url": "https://www.youtube.com/watch?v=COkABzTYUBA"
     },
@@ -26367,7 +26376,7 @@
       "id": "jfWv04utWMg",
       "title": "You begin to feel a painful shock run through your body... #shorts",
       "publishedAt": "2021-09-10T00:59:53Z",
-      "views": 7310,
+      "views": 7312,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -26402,7 +26411,7 @@
       "id": "aQEj0nJtMvY",
       "title": "This is the Only Game that Makes me Feel Smart",
       "publishedAt": "2023-12-13T21:00:01Z",
-      "views": 7173,
+      "views": 7174,
       "tags": [
         "olexa",
         "best roguelike games 2023",
@@ -26847,7 +26856,7 @@
       "id": "rDBrhBfiFMc",
       "title": "Doing a crossword with @Retromation and @orbitalpotato …",
       "publishedAt": "2024-11-22T21:59:26Z",
-      "views": 6300,
+      "views": 6302,
       "tags": [],
       "url": "https://www.youtube.com/watch?v=rDBrhBfiFMc"
     },
@@ -27689,7 +27698,7 @@
       "id": "IFvSuq77FQo",
       "title": "How to Make Effective Indie Game Thumbnails and Press Kits (Asset Extraction, Design, + more)",
       "publishedAt": "2024-01-18T16:00:09Z",
-      "views": 5125,
+      "views": 5126,
       "tags": [
         "olexa",
         "how to make thumbnails",
@@ -28039,7 +28048,7 @@
       "id": "h4fK31LookA",
       "title": "FTB Tutorial: Railcraft Tanks",
       "publishedAt": "2013-10-04T23:35:35Z",
-      "views": 4823,
+      "views": 4824,
       "tags": [
         "minecraft",
         "mine",
@@ -28414,6 +28423,16 @@
       "url": "https://www.youtube.com/watch?v=IXVkTBjE_AM"
     },
     {
+      "id": "iEQ128sifd8",
+      "title": "They Recreated this 2D Roguelike PVP Game in 3D (feat. @TimeToGrind)",
+      "publishedAt": "2023-04-06T15:00:33Z",
+      "views": 4468,
+      "tags": [
+        "olexa"
+      ],
+      "url": "https://www.youtube.com/watch?v=iEQ128sifd8"
+    },
+    {
       "id": "KeTTu04GXzc",
       "title": "Wait, Lego Fortnite is Kinda Great",
       "publishedAt": "2023-12-16T20:00:06Z",
@@ -28426,16 +28445,6 @@
         "roguelike"
       ],
       "url": "https://www.youtube.com/watch?v=KeTTu04GXzc"
-    },
-    {
-      "id": "iEQ128sifd8",
-      "title": "They Recreated this 2D Roguelike PVP Game in 3D (feat. @TimeToGrind)",
-      "publishedAt": "2023-04-06T15:00:33Z",
-      "views": 4467,
-      "tags": [
-        "olexa"
-      ],
-      "url": "https://www.youtube.com/watch?v=iEQ128sifd8"
     },
     {
       "id": "Djgxn50lZRc",
@@ -28560,7 +28569,7 @@
       "id": "mbXkgT_v5zM",
       "title": "TACKLING REDACTLE!  |  Wordle Variants with Tyler",
       "publishedAt": "2022-08-03T21:00:33Z",
-      "views": 4353,
+      "views": 4356,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -28592,6 +28601,16 @@
       "url": "https://www.youtube.com/watch?v=7RvY6XbqxZM"
     },
     {
+      "id": "2JjwuewV2uE",
+      "title": "Understanding Creativity in Content Creation (w/ @orbitalpotato )",
+      "publishedAt": "2026-01-14T17:00:05Z",
+      "views": 4344,
+      "tags": [
+        "olexa"
+      ],
+      "url": "https://www.youtube.com/watch?v=2JjwuewV2uE"
+    },
+    {
       "id": "Zyx3VBwmILs",
       "title": "We've Never Been More Back",
       "publishedAt": "2023-11-12T19:00:21Z",
@@ -28606,28 +28625,10 @@
       "url": "https://www.youtube.com/watch?v=Zyx3VBwmILs"
     },
     {
-      "id": "2JjwuewV2uE",
-      "title": "Understanding Creativity in Content Creation (w/ @orbitalpotato )",
-      "publishedAt": "2026-01-14T17:00:05Z",
-      "views": 4342,
-      "tags": [
-        "olexa"
-      ],
-      "url": "https://www.youtube.com/watch?v=2JjwuewV2uE"
-    },
-    {
-      "id": "hhFyWmYJh0A",
-      "title": "POLLING OF ISAAC REVELATIONS!",
-      "publishedAt": "2018-10-22T16:58:29Z",
-      "views": 4292,
-      "tags": [],
-      "url": "https://www.youtube.com/watch?v=hhFyWmYJh0A"
-    },
-    {
       "id": "4tCw25H4e78",
       "title": "First Person Deckbuilding Roguelite?!  |  Olexa Looks at: Shroom and Gloom",
       "publishedAt": "2022-02-24T19:00:03Z",
-      "views": 4290,
+      "views": 4292,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -28643,6 +28644,14 @@
         "gloom and shroom addon"
       ],
       "url": "https://www.youtube.com/watch?v=4tCw25H4e78"
+    },
+    {
+      "id": "hhFyWmYJh0A",
+      "title": "POLLING OF ISAAC REVELATIONS!",
+      "publishedAt": "2018-10-22T16:58:29Z",
+      "views": 4292,
+      "tags": [],
+      "url": "https://www.youtube.com/watch?v=hhFyWmYJh0A"
     },
     {
       "id": "mEMhuBBYUQQ",
@@ -28745,7 +28754,7 @@
       "id": "X9bCCtgeSHs",
       "title": "Modded Gungeon is Hard #olexa #roguelike #roguelite #games #enterthegungeon",
       "publishedAt": "2023-01-12T22:42:35Z",
-      "views": 4220,
+      "views": 4218,
       "tags": [],
       "url": "https://www.youtube.com/watch?v=X9bCCtgeSHs"
     },
@@ -29072,6 +29081,16 @@
       "url": "https://www.youtube.com/watch?v=Tv69gVIgRz8"
     },
     {
+      "id": "vMAOdVmlAHc",
+      "title": "I Automated Golf",
+      "publishedAt": "2026-11-28T18:00:06Z",
+      "views": 3831,
+      "tags": [
+        "olexa"
+      ],
+      "url": "https://www.youtube.com/watch?v=vMAOdVmlAHc"
+    },
+    {
       "id": "D-OSf7dmj9g",
       "title": "MY ISAAC IS CURSED!?  |  Olexa Spooktober  |  1",
       "publishedAt": "2019-10-19T18:03:19Z",
@@ -29328,7 +29347,7 @@
       "id": "FPjF_xRFFgI",
       "title": "GLORY TO SASKATCHEWAN! :: Papers, Please :: 1",
       "publishedAt": "2018-02-21T20:00:01Z",
-      "views": 3570,
+      "views": 3569,
       "tags": [
         "papers please",
         "papers",
@@ -30163,7 +30182,7 @@
       "id": "CiCNoHlvHHs",
       "title": "My First Time Playing Lethal Company...",
       "publishedAt": "2024-01-19T19:00:06Z",
-      "views": 3077,
+      "views": 3078,
       "tags": [
         "olexa",
         "best roguelike games 2023",
@@ -30395,7 +30414,7 @@
       "id": "NChDHrAnBeg",
       "title": "WHOLESOMEVERSE PYRAMID!  |  Drafting our run",
       "publishedAt": "2021-08-22T17:00:27Z",
-      "views": 2946,
+      "views": 2947,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -30944,7 +30963,7 @@
       "id": "_Ju9R9ek5bQ",
       "title": "Happy Wheels Part 1: Gruesome Deaths",
       "publishedAt": "2012-10-22T22:57:53Z",
-      "views": 2547,
+      "views": 2548,
       "tags": [
         "happy",
         "wheels",
@@ -31566,7 +31585,7 @@
       "id": "yozNOgP4njg",
       "title": "WHEEL OF SPIRE vs. RHAPSODY!",
       "publishedAt": "2019-12-23T19:00:07Z",
-      "views": 2068,
+      "views": 2069,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -31689,7 +31708,7 @@
       "id": "RcMNM8BfctA",
       "title": "THE BEST WEAPON... IS A CAR  |  It MIGHT NOT BE Fortnite with @orbitalpotato",
       "publishedAt": "2021-09-05T20:00:04Z",
-      "views": 1947,
+      "views": 1948,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -32217,7 +32236,7 @@
       "id": "p4enE-vYBwU",
       "title": "RUN IT BACK BABY! NEW SEASON!  |  There's a CHANCE it's not Fortnite with @orbitalpotato",
       "publishedAt": "2021-10-16T21:00:28Z",
-      "views": 1601,
+      "views": 1602,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -32780,7 +32799,7 @@
       "id": "Fb5SE-qqXHY",
       "title": "THE ORBITALEXA OLYMPIC RANT!  |  It MIGHT NOT BE Fortnite with @orbitalpotato",
       "publishedAt": "2021-08-08T19:00:04Z",
-      "views": 1308,
+      "views": 1309,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -33415,6 +33434,27 @@
       "url": "https://www.youtube.com/watch?v=tKOC-QXnAOE"
     },
     {
+      "id": "D6z_usuHiLk",
+      "title": "Tekkit Factories Part 2: Double the Rubber and Twice the Trouble",
+      "publishedAt": "2012-07-19T20:51:56Z",
+      "views": 1140,
+      "tags": [
+        "mine",
+        "craft",
+        "minecraft",
+        "mining",
+        "crafting",
+        "minecrafting",
+        "fun",
+        "game",
+        "youtube",
+        "tekkit",
+        "technic",
+        "pack"
+      ],
+      "url": "https://www.youtube.com/watch?v=D6z_usuHiLk"
+    },
+    {
       "id": "E3szkDJ0bKI",
       "title": "THE GREATEST GAME IN NOT FORTNITE HISTORY! w/ @Moddiply & @orbitalpotato",
       "publishedAt": "2022-04-15T20:00:06Z",
@@ -33446,27 +33486,6 @@
         "actually it's definitely not fortnite"
       ],
       "url": "https://www.youtube.com/watch?v=qW5vdnzzA-8"
-    },
-    {
-      "id": "D6z_usuHiLk",
-      "title": "Tekkit Factories Part 2: Double the Rubber and Twice the Trouble",
-      "publishedAt": "2012-07-19T20:51:56Z",
-      "views": 1139,
-      "tags": [
-        "mine",
-        "craft",
-        "minecraft",
-        "mining",
-        "crafting",
-        "minecrafting",
-        "fun",
-        "game",
-        "youtube",
-        "tekkit",
-        "technic",
-        "pack"
-      ],
-      "url": "https://www.youtube.com/watch?v=D6z_usuHiLk"
     },
     {
       "id": "VhrLeQBKgFU",
@@ -33877,6 +33896,20 @@
       "url": "https://www.youtube.com/watch?v=4oxf99qafps"
     },
     {
+      "id": "KfPS1hSsvjI",
+      "title": "WINS OR ANIME!  |  It MIGHT NOT BE Fortnite with @orbitalpotato  |  Finale",
+      "publishedAt": "2021-09-17T21:00:18Z",
+      "views": 1037,
+      "tags": [
+        "yt:quality=high",
+        "olexa",
+        "games",
+        "roguelite",
+        "roguelike"
+      ],
+      "url": "https://www.youtube.com/watch?v=KfPS1hSsvjI"
+    },
+    {
       "id": "34S22ZSnmWY",
       "title": "CANDY, HARAMBE, AND FAT GEORGES!  |  It MIGHT NOT BE Fortnite with @orbitalpotato",
       "publishedAt": "2021-07-27T19:00:00Z",
@@ -33889,20 +33922,6 @@
         "roguelike"
       ],
       "url": "https://www.youtube.com/watch?v=34S22ZSnmWY"
-    },
-    {
-      "id": "KfPS1hSsvjI",
-      "title": "WINS OR ANIME!  |  It MIGHT NOT BE Fortnite with @orbitalpotato  |  Finale",
-      "publishedAt": "2021-09-17T21:00:18Z",
-      "views": 1036,
-      "tags": [
-        "yt:quality=high",
-        "olexa",
-        "games",
-        "roguelite",
-        "roguelike"
-      ],
-      "url": "https://www.youtube.com/watch?v=KfPS1hSsvjI"
     },
     {
       "id": "Xb5yCUkYnJw",
@@ -34059,7 +34078,7 @@
       "id": "36-gGGu4Ej4",
       "title": "THIS ONE IS FORTNITE.  |  Views now, please. with @orbitalpotato",
       "publishedAt": "2021-08-30T19:00:02Z",
-      "views": 1005,
+      "views": 1006,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -34428,7 +34447,7 @@
       "id": "_jwwMAuW2PA",
       "title": "TAPAS AND TATERS!  |  It MIGHT NOT BE Fortnite with @orbitalpotato",
       "publishedAt": "2021-09-12T21:00:10Z",
-      "views": 922,
+      "views": 923,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -34495,6 +34514,20 @@
       "url": "https://www.youtube.com/watch?v=zLPeFVeBlCI"
     },
     {
+      "id": "153GV03NcUQ",
+      "title": "BATTLE OF CORN LAKE!  |  It MIGHT NOT BE Fortnite with @orbitalpotato",
+      "publishedAt": "2021-08-17T20:00:00Z",
+      "views": 902,
+      "tags": [
+        "yt:quality=high",
+        "olexa",
+        "games",
+        "roguelite",
+        "roguelike"
+      ],
+      "url": "https://www.youtube.com/watch?v=153GV03NcUQ"
+    },
+    {
       "id": "ri9vhh-iy_s",
       "title": "WOW CYCLOPS SUCKS! :: Tyler Nostalgia's in: Insaniquarium",
       "publishedAt": "2017-11-17T21:42:07Z",
@@ -34507,20 +34540,6 @@
         "commentary"
       ],
       "url": "https://www.youtube.com/watch?v=ri9vhh-iy_s"
-    },
-    {
-      "id": "153GV03NcUQ",
-      "title": "BATTLE OF CORN LAKE!  |  It MIGHT NOT BE Fortnite with @orbitalpotato",
-      "publishedAt": "2021-08-17T20:00:00Z",
-      "views": 901,
-      "tags": [
-        "yt:quality=high",
-        "olexa",
-        "games",
-        "roguelite",
-        "roguelike"
-      ],
-      "url": "https://www.youtube.com/watch?v=153GV03NcUQ"
     },
     {
       "id": "oFAgtbW86bA",
@@ -34934,7 +34953,7 @@
       "id": "uYZBDgiw79Y",
       "title": "HIBACHIS, SUPERMAN, AND CAR MISTAKES!  |  It MIGHT NOT BE Fortnite with @orbitalpotato",
       "publishedAt": "2021-08-21T19:00:34Z",
-      "views": 790,
+      "views": 791,
       "tags": [
         "yt:quality=high",
         "olexa",
@@ -40009,27 +40028,6 @@
       "url": "https://www.youtube.com/watch?v=o4glnHW4XIM"
     },
     {
-      "id": "6CjhKPWadGg",
-      "title": "Feed the Beast Episode 2: Exploring Mines",
-      "publishedAt": "2013-04-11T03:02:32Z",
-      "views": 141,
-      "tags": [
-        "feed the beast",
-        "feed",
-        "the",
-        "beast",
-        "episode",
-        "mine",
-        "craft",
-        "minecraft",
-        "xbox",
-        "direwolf20",
-        "direwolf",
-        "vintage"
-      ],
-      "url": "https://www.youtube.com/watch?v=6CjhKPWadGg"
-    },
-    {
       "id": "j5LaQ8suTE4",
       "title": "SURF TO VICTORY! :: Ultimate Chicken Horse with Friends :: 6",
       "publishedAt": "2016-12-01T19:00:01Z",
@@ -40133,6 +40131,27 @@
         "vintagebeef"
       ],
       "url": "https://www.youtube.com/watch?v=yYig_8MtX4A"
+    },
+    {
+      "id": "6CjhKPWadGg",
+      "title": "Feed the Beast Episode 2: Exploring Mines",
+      "publishedAt": "2013-04-11T03:02:32Z",
+      "views": 139,
+      "tags": [
+        "feed the beast",
+        "feed",
+        "the",
+        "beast",
+        "episode",
+        "mine",
+        "craft",
+        "minecraft",
+        "xbox",
+        "direwolf20",
+        "direwolf",
+        "vintage"
+      ],
+      "url": "https://www.youtube.com/watch?v=6CjhKPWadGg"
     },
     {
       "id": "7XI76IEYK1c",
@@ -41805,6 +41824,27 @@
       "url": "https://www.youtube.com/watch?v=t4Q1rROzSuk"
     },
     {
+      "id": "1hC3KhVBpTI",
+      "title": "Slender Gameplay and Commentary #2",
+      "publishedAt": "2012-10-21T02:45:43Z",
+      "views": 80,
+      "tags": [
+        "slender",
+        "slenderman",
+        "eight",
+        "pages",
+        "creepy",
+        "slendy",
+        "slendermangame",
+        "game",
+        "slender.com",
+        "freaking",
+        "freakin",
+        "manscary"
+      ],
+      "url": "https://www.youtube.com/watch?v=1hC3KhVBpTI"
+    },
+    {
       "id": "goNP0HhJ0BU",
       "title": "Undertale :: Asgore :: 14",
       "publishedAt": "2016-05-10T20:16:37Z",
@@ -41824,27 +41864,6 @@
         "the"
       ],
       "url": "https://www.youtube.com/watch?v=goNP0HhJ0BU"
-    },
-    {
-      "id": "1hC3KhVBpTI",
-      "title": "Slender Gameplay and Commentary #2",
-      "publishedAt": "2012-10-21T02:45:43Z",
-      "views": 79,
-      "tags": [
-        "slender",
-        "slenderman",
-        "eight",
-        "pages",
-        "creepy",
-        "slendy",
-        "slendermangame",
-        "game",
-        "slender.com",
-        "freaking",
-        "freakin",
-        "manscary"
-      ],
-      "url": "https://www.youtube.com/watch?v=1hC3KhVBpTI"
     },
     {
       "id": "4u2NIm1FujQ",
