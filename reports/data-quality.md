@@ -1,22 +1,22 @@
 # Olexa Data Quality V2 audit
 
-Generated: 2026-12-29T18:54:27.245Z
+Generated: 2026-12-30T00:45:38.442Z
 
 ## Coverage
 
-- Before (Steam/manual rules): **3,217 / 6,379 (50.4%)**
-- After Data Quality V2: **5,009 / 6,379 (78.5%)**
-- Newly identified through metadata inheritance: **1,792**
+- Before (Steam/manual rules): **3,218 / 6,380 (50.4%)**
+- After Data Quality V2: **5,009 / 6,380 (78.5%)**
+- Newly identified through metadata inheritance: **1,791**
 - Canonical games: **767**
-- Unidentified: **1,370**
-- Ambiguous: **689**
+- Unidentified: **1,371**
+- Ambiguous: **690**
 - Possible duplicate mapping groups: **8**
 - Malformed canonical names: **0**
 
 ## Identification sources
 
 - steam: 3,071
-- unidentified: 1,370
+- unidentified: 1,371
 - title: 781
 - metadata: 760
 - tags: 188
@@ -27,55 +27,55 @@ Generated: 2026-12-29T18:54:27.245Z
 ## Highest-view unidentified videos
 
 - [101 Facts and Tips for The Binding of Isaac: Afterbirth+](https://www.youtube.com/watch?v=LIsF0Ln8djg) — 822,581 views (2018-05-19)
-- [Every Time I Get Hit, the Roguelike Changes](https://www.youtube.com/watch?v=ChOVBro2sZw) — 609,495 views (2023-03-26)
-- [The HISTORY of the Binding of Isaac!  |  [ Original to Repentance ]](https://www.youtube.com/watch?v=ZZpwOlLLL6I) — 582,735 views (2020-01-26)
-- [TOP 10 WORST ITEMS IN AFTERBIRTH + !](https://www.youtube.com/watch?v=eeNgoS0Lu44) — 563,775 views (2017-04-26)
+- [Every Time I Get Hit, the Roguelike Changes](https://www.youtube.com/watch?v=ChOVBro2sZw) — 609,496 views (2023-03-26)
+- [The HISTORY of the Binding of Isaac!  |  [ Original to Repentance ]](https://www.youtube.com/watch?v=ZZpwOlLLL6I) — 582,738 views (2020-01-26)
+- [TOP 10 WORST ITEMS IN AFTERBIRTH + !](https://www.youtube.com/watch?v=eeNgoS0Lu44) — 563,776 views (2017-04-26)
 - [TOP 20 SOY MILK SYNERGIES IN AFTERBIRTH+!](https://www.youtube.com/watch?v=M1ZWdbiSKbE) — 531,214 views (2018-05-26)
-- [TOP 10 SYNERGIES FOR 'THE FORGOTTEN'!](https://www.youtube.com/watch?v=cq7WCiJluBs) — 434,338 views (2018-05-06)
-- [The HISTORY of the Keeper in the Binding of Isaac!  [Original to Repentance]](https://www.youtube.com/watch?v=Tw4-1FQbrfM) — 431,998 views (2021-10-23)
-- [I Made Roguelike Lockout Bingo, Except There’s a Twist…](https://www.youtube.com/watch?v=oqfKhyP1Wdk) — 377,513 views (2025-08-24)
+- [TOP 10 SYNERGIES FOR 'THE FORGOTTEN'!](https://www.youtube.com/watch?v=cq7WCiJluBs) — 434,339 views (2018-05-06)
+- [The HISTORY of the Keeper in the Binding of Isaac!  [Original to Repentance]](https://www.youtube.com/watch?v=Tw4-1FQbrfM) — 432,002 views (2021-10-23)
+- [I Made Roguelike Lockout Bingo, Except There’s a Twist…](https://www.youtube.com/watch?v=oqfKhyP1Wdk) — 377,658 views (2025-08-24)
 - [101 MORE Facts about The Binding of Isaac AFTERBIRTH+!](https://www.youtube.com/watch?v=JJMcsstCddQ) — 327,008 views (2020-05-24)
 - [HOW TO BREAK THE GAME! [Binding of Isaac Afterbirth+ In Depth Guide] **OUTDATED FOR REPENTANCE**](https://www.youtube.com/watch?v=CTweoydwm3w) — 308,582 views (2017-06-14)
-- [The BEST BRIMSTONE SYNERGIES in the Binding of Isaac: REPENTANCE!](https://www.youtube.com/watch?v=Fxjtm3JK7rI) — 276,485 views (2021-05-09)
+- [The BEST BRIMSTONE SYNERGIES in the Binding of Isaac: REPENTANCE!](https://www.youtube.com/watch?v=Fxjtm3JK7rI) — 276,486 views (2021-05-09)
 - [TOP 10 MOM'S KNIFE SYNERGIES in AFTERBIRTH+!](https://www.youtube.com/watch?v=YT7u75KCUg4) — 236,290 views (2019-03-30)
 - [How to Use the Debug Console in the Binding of Isaac AFTERBIRTH +! **OUTDATED**](https://www.youtube.com/watch?v=4r-D5jrWlwU) — 220,270 views (2017-02-03)
-- [Every Time I Get Hit, the Roguelike Changes through History](https://www.youtube.com/watch?v=gp76eqyDlxs) — 213,609 views (2023-11-05)
+- [Every Time I Get Hit, the Roguelike Changes through History](https://www.youtube.com/watch?v=gp76eqyDlxs) — 213,611 views (2023-11-05)
 - [Can you Beat The Password Game?](https://www.youtube.com/watch?v=RDHhGhOn7EE) — 207,307 views (2023-07-01)
-- [Every Time I Get Hit, MORE Roguelikes Change](https://www.youtube.com/watch?v=_IyHzB9MxVc) — 195,749 views (2023-04-05)
+- [Every Time I Get Hit, MORE Roguelikes Change](https://www.youtube.com/watch?v=_IyHzB9MxVc) — 195,750 views (2023-04-05)
 - [TOP 15 DEVIL DEAL ITEMS in The Binding of Isaac: AFTERBIRTH+!](https://www.youtube.com/watch?v=6_y6U4LAbrI) — 174,132 views (2019-07-27)
-- [The ONLY Overwhelmingly Positive Deckbuilding Roguelikes](https://www.youtube.com/watch?v=1ZGM_kbnabY) — 160,630 views (2024-06-24)
-- [My Illegal Cyberpunk Shop Is Finally Open](https://www.youtube.com/watch?v=x0U2egI8Tfw) — 156,187 views (2026-10-31)
+- [The ONLY Overwhelmingly Positive Deckbuilding Roguelikes](https://www.youtube.com/watch?v=1ZGM_kbnabY) — 160,649 views (2024-06-24)
+- [My Illegal Cyberpunk Shop Is Finally Open](https://www.youtube.com/watch?v=x0U2egI8Tfw) — 156,258 views (2026-10-31)
 - [This is the BEST Tactical Roguelike of 2023](https://www.youtube.com/watch?v=kTu_6jpQyeM) — 151,709 views (2023-04-03)
 - [HOW TO GET -1 FIRE RATE! EVERYTHING ABOUT TEARS! :: In Depth Isaac :: 1](https://www.youtube.com/watch?v=LWCQKRjHooo) — 125,440 views (2017-09-03)
 - [it's that mod you all want me to play](https://www.youtube.com/watch?v=j5r6jvsxBpU) — 118,555 views (2018-04-03)
-- [WHAT IS A ROGUELIKE? [Roguelike vs Roguelite]](https://www.youtube.com/watch?v=koxMgiQhZf4) — 113,481 views (2018-07-14)
-- [Roguelike Deckbuilding... Tetris?](https://www.youtube.com/watch?v=au9CptSolpI) — 109,787 views (2025-01-23)
+- [WHAT IS A ROGUELIKE? [Roguelike vs Roguelite]](https://www.youtube.com/watch?v=koxMgiQhZf4) — 113,487 views (2018-07-14)
+- [Roguelike Deckbuilding... Tetris?](https://www.youtube.com/watch?v=au9CptSolpI) — 109,791 views (2025-01-23)
 - [Every Time I Get Hit, the Game Changes to a MORE OBSCURE Roguelike](https://www.youtube.com/watch?v=YBs2f62HU2A) — 105,006 views (2023-04-23)
 - [The TOP 10 Indie Games of 2024](https://www.youtube.com/watch?v=ROeyrCws0ow) — 100,660 views (2024-12-31)
 - [HOW TO GET 25,000 DAMAGE! :: In Depth Isaac: Damage](https://www.youtube.com/watch?v=b8gA10W0gYk) — 99,531 views (2018-01-06)
-- [They Turned the Mobile Game Ad into a Roguelike](https://www.youtube.com/watch?v=De8gRiDTovc) — 98,115 views (2026-11-30)
+- [They Turned the Mobile Game Ad into a Roguelike](https://www.youtube.com/watch?v=De8gRiDTovc) — 98,129 views (2026-11-30)
 - [TOP 10 ITEMS ADDED IN AFTERBIRTH + !](https://www.youtube.com/watch?v=-upPAzrLbbQ) — 96,897 views (2017-02-27)
 - [25 Facts You May Not Have Known About the Binding of Isaac AFTERBIRTH](https://www.youtube.com/watch?v=yVI8Tul6nzY) — 92,136 views (2016-06-14)
-- [RANKING ALL 34 CHARACTERS IN THE BINDING OF ISAAC: REPENTANCE...](https://www.youtube.com/watch?v=j3Oa3ClY7nc) — 91,728 views (2021-06-26)
-- [This Entire Game is One Giant Mystery](https://www.youtube.com/watch?v=MGP-10UKbZ0) — 91,593 views (2026-11-17)
-- [There's 10,000,000 Pixels but I'm Looking for 1](https://www.youtube.com/watch?v=xD6MJlIac-o) — 91,310 views (2026-12-15)
-- [The BEST Top Down Shooter Roguelike in Years](https://www.youtube.com/watch?v=ImfjWGcKC4U) — 89,620 views (2025-03-11)
-- [I'm Not Proud of My Videos](https://www.youtube.com/watch?v=pVG_5qYpSSQ) — 89,535 views (2025-11-20)
+- [This Entire Game is One Giant Mystery](https://www.youtube.com/watch?v=MGP-10UKbZ0) — 91,785 views (2026-11-17)
+- [RANKING ALL 34 CHARACTERS IN THE BINDING OF ISAAC: REPENTANCE...](https://www.youtube.com/watch?v=j3Oa3ClY7nc) — 91,729 views (2021-06-26)
+- [There's 10,000,000 Pixels but I'm Looking for 1](https://www.youtube.com/watch?v=xD6MJlIac-o) — 91,366 views (2026-12-15)
+- [The BEST Top Down Shooter Roguelike in Years](https://www.youtube.com/watch?v=ImfjWGcKC4U) — 89,636 views (2025-03-11)
+- [I'm Not Proud of My Videos](https://www.youtube.com/watch?v=pVG_5qYpSSQ) — 89,536 views (2025-11-20)
 - [EVERYTHING TO KNOW ABOUT EDEN! :: In Depth Isaac :: 2](https://www.youtube.com/watch?v=Y46lOOD-20E) — 83,940 views (2017-09-23)
-- [If You Like These Roguelikes, You’ll Love These Replacements](https://www.youtube.com/watch?v=tO3fLhs59x4) — 83,400 views (2023-10-21)
+- [If You Like These Roguelikes, You’ll Love These Replacements](https://www.youtube.com/watch?v=tO3fLhs59x4) — 83,401 views (2023-10-21)
 - [TOP 10 LUMP OF COAL SYNERGIES!](https://www.youtube.com/watch?v=YemIJJec3zU) — 80,045 views (2017-12-30)
-- [This is the Ultimate 200+ Roguelike Ranking](https://www.youtube.com/watch?v=ljcXEJxreWA) — 78,671 views (2023-04-28)
+- [This is the Ultimate 200+ Roguelike Ranking](https://www.youtube.com/watch?v=ljcXEJxreWA) — 78,673 views (2023-04-28)
 - [TOP 10 ORBITALS IN AFTERBIRTH+!](https://www.youtube.com/watch?v=DXNx55Izptg) — 77,489 views (2018-11-11)
 - [😅](https://www.youtube.com/watch?v=jayeMzegTCA) — 77,047 views (2026-06-18)
-- [Probably Stolen is Simply Excellent](https://www.youtube.com/watch?v=-oEZgfxrRy4) — 76,452 views (2026-11-02)
-- [The BEST Big Number Roguelike of 2026](https://www.youtube.com/watch?v=oSEoUIn7naY) — 76,296 views (2026-09-29)
-- [My Favorite Idle Farming Game is Back](https://www.youtube.com/watch?v=4IFnXJIKidE) — 74,636 views (2026-11-03)
+- [Probably Stolen is Simply Excellent](https://www.youtube.com/watch?v=-oEZgfxrRy4) — 76,499 views (2026-11-02)
+- [The BEST Big Number Roguelike of 2026](https://www.youtube.com/watch?v=oSEoUIn7naY) — 76,336 views (2026-09-29)
+- [My Favorite Idle Farming Game is Back](https://www.youtube.com/watch?v=4IFnXJIKidE) — 74,662 views (2026-11-03)
 - [TOP 10 ITEMS TO LOOK FORWARD TO IN REPENTANCE!](https://www.youtube.com/watch?v=CtXj2aMEzv0) — 74,202 views (2020-06-07)
 - [THE WHEEL OF ISAAC!](https://www.youtube.com/watch?v=DU-jf5atMcw) — 71,945 views (2017-09-16)
-- [This INSANE Plants vs. Zombies Mod Shocked Me](https://www.youtube.com/watch?v=bcUNM9U4Uug) — 71,929 views (2025-10-22)
-- [This Banger Boss Battling Roguelike Only Uses ONE BUTTON!?](https://www.youtube.com/watch?v=yaYFvZWUVbY) — 69,532 views (2024-08-06)
+- [This INSANE Plants vs. Zombies Mod Shocked Me](https://www.youtube.com/watch?v=bcUNM9U4Uug) — 71,930 views (2025-10-22)
+- [This Banger Boss Battling Roguelike Only Uses ONE BUTTON!?](https://www.youtube.com/watch?v=yaYFvZWUVbY) — 69,572 views (2024-08-06)
 - [THE DRAFTING OF ISAAC!](https://www.youtube.com/watch?v=uP2z5kvXkhQ) — 69,264 views (2018-05-12)
-- [Slot Machine + Balatro = NEW ROGUELIKE](https://www.youtube.com/watch?v=5Fb9GwVlEpk) — 69,217 views (2025-10-09)
+- [Slot Machine + Balatro = NEW ROGUELIKE](https://www.youtube.com/watch?v=5Fb9GwVlEpk) — 69,218 views (2025-10-09)
 
 ## Ambiguous videos
 
